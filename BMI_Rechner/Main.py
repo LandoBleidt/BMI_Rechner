@@ -1,7 +1,7 @@
-weight1 = input ("Geben Sie die Größe von Person 1 in Metern ein: ")
-height1 = input ("Geben Sie das Gewicht von Person 1 in Kilogramm ein: ")
-weight2 = input ("Geben Sie die Größe von Person 2 in Metern ein: ")
-height2 = input ("Geben Sie das Gewicht von Person 2 in Kilogramm ein: ")
+height1 = input ("Geben Sie die Größe von Person 1 in Metern ein: ")
+weight1 = input ("Geben Sie das Gewicht von Person 1 in Kilogramm ein: ")
+height2 = input ("Geben Sie die Größe von Person 2 in Metern ein: ")
+weight2 = input ("Geben Sie das Gewicht von Person 2 in Kilogramm ein: ")
 untergewicht = 18.5
 normalgewicht = 24.9
 übergewicht = 29.9
